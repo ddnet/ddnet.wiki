@@ -14,7 +14,7 @@ DDNet compiles and runs on Windows, Linux and OSX, supports the classical method
 * libogg
 
 # Bam
-You can get bam from your distros package manager on linux, from `brew` on OSX or build it from [source](https://github.com/matricks/bam) on all platforms.
+You can get bam from your distros package manager on Linux, from `brew` on OSX or build it from [source](https://github.com/matricks/bam) on all platforms.
 
     bam configure
     bam client_release
