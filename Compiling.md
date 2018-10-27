@@ -25,6 +25,6 @@ You can get bam from your distros package manager on Linux, from `brew` on OSX o
 We support both in and out of source builds, the recommended method is building out of source.
 
     mkdir build && cd build
-    cmake .. -DCLIENT OFF # Server only build
-    cmake .. -DMYSQL ON # SQL Build
+    cmake .. -DCLIENT=OFF # Server only build
+    cmake .. -DMYSQL=ON # SQL Build
     make
