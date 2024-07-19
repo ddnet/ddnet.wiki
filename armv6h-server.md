@@ -1,1 +1,0 @@
--fsigned-char is needed to get the server to correctly display special characters.
